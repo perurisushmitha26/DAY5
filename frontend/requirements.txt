@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-dotenv
+python-dotenv
+pydantic
+pytest
+httpx
+google-genai
+tenacity
+
